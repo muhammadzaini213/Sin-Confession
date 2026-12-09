@@ -1,0 +1,12 @@
+{
+  "judulSitus": "Pengakuan Dosa IPPL",
+  "tahunTerbaru": 2026,
+  "daftar": [
+    {
+      "tahun": 2026,
+      "judul": "Tahun Eksekusi 2026",
+      "catatan": "Empat belas butir pengakuan yang dikumpulkan sepanjang tahun eksekusi.",
+      "file": "data/tahun/2026.json"
+    }
+  ]
+}

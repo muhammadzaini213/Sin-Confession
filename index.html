@@ -2,128 +2,76 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<title>Pengakuan Dosa IPPL</title>
-<meta name="claude:search" content="Halaman statis berbentuk kertas A4 perkamen dengan border bergaya Renaisans, judul dan daftar bernomor bertulisan tangan miring. Setiap butir berisi saran dan nama pemberi saran, diambil dari data JSON. Mirip piagam atau naskah kuno.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Italianno&display=swap">
-<style>
-:root{--bg:#e9e4d8;--ink:#2a1a0e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1a16}}
-:root[data-theme="dark"]{--bg:#1d1a16}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);display:flex;justify-content:center;padding:16px 10px 28px}
-.sheet{position:relative;width:min(100%,210mm);aspect-ratio:210/297;container-type:inline-size;box-shadow:0 2px 14px rgba(0,0,0,.3);background:#f3e6c8}
-.sheet>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.content{position:relative;padding:15cqw 15cqw 14cqw;color:var(--ink);font-family:Italianno,"Brush Script MT","Segoe Script",cursive}
-h1{text-align:center;margin:0 0 2.6cqw;font-family:"Great Vibes",Italianno,"Brush Script MT",cursive;font-weight:400;font-size:5cqw;line-height:1.15;text-shadow:.12cqw 0 0 currentColor}ol{margin:0;padding-left:4.5cqw}
-li{font-size:3.3cqw;line-height:1.3;margin-bottom:.9cqw;padding-left:.7cqw}
-li::marker{font-family:Georgia,"Times New Roman",serif;font-size:2.1cqw}
-.nama{white-space:nowrap}
-@page{size:A4;margin:0}
-@media print{:root{padding:0}body{background:#fff;padding:0;display:block}.sheet{width:210mm;box-shadow:none}}
-</style>
+<title>Pengakuan Dosa IPPL — Naskah Tahunan</title>
+<meta name="description" content="Arsip pengakuan dosa IPPL, dikumpulkan tahun demi tahun dalam bentuk naskah digital. Setiap tahun punya edisi baru.">
+<meta name="theme-color" content="#140f0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23140f0b'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23c9a24a'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body>
-<div class="sheet">
-<svg viewBox="0 0 210 297" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <defs>
-    <radialGradient id="aged" cx="50%" cy="50%" r="75%">
-      <stop offset="0" stop-color="#f6ecd2"/><stop offset=".75" stop-color="#f0e1bd"/><stop offset="1" stop-color="#dcc590"/>
-    </radialGradient>
-    <g id="arm">
-      <path d="M11.5 6 C18 6 20 2.5 27 4 C32 5 33 9 29.5 9.5 C26.5 10 26 6.5 29 6.5" stroke="#4a2c17" stroke-width=".6" fill="none" stroke-linecap="round"/>
-      <path d="M16 5.2 C17 1.5 21 .8 23 2.5 C21 4.5 18.5 5.3 16 5.2Z" fill="#a67c2e"/>
-      <path d="M19 6.6 C20 9.5 23.5 10.5 25.5 9 C23.5 7 21 6.4 19 6.6Z" fill="#7a1f2b"/>
-      <circle cx="31" cy="6.4" r=".9" fill="#a67c2e"/>
-    </g>
-    <g id="corner">
-      <circle cx="6" cy="6" r="5.4" fill="#f3e6c8" stroke="#a67c2e" stroke-width=".5"/>
-      <circle cx="6" cy="6" r="4.6" fill="#7a1f2b"/>
-      <circle cx="6" cy="6" r="3" fill="none" stroke="#f3e6c8" stroke-width=".4"/>
-      <circle cx="6" cy="6" r="1.2" fill="#c9a24a"/>
-      <use href="#arm"/><use href="#arm" transform="matrix(0 1 1 0 0 0)"/>
-    </g>
-    <g id="lozenge">
-      <path d="M0 -4.6 L6.2 0 L0 4.6 L-6.2 0Z" fill="#7a1f2b" stroke="#a67c2e" stroke-width=".5"/>
-      <path d="M0 -2.4 L3.3 0 L0 2.4 L-3.3 0Z" fill="none" stroke="#f3e6c8" stroke-width=".3"/>
-      <circle r=".9" fill="#c9a24a"/><circle cx="-8.4" r=".7" fill="#a67c2e"/><circle cx="8.4" r=".7" fill="#a67c2e"/>
-    </g>
-  </defs>
-  <rect width="210" height="297" fill="url(#aged)"/>
-  <rect x="6" y="6" width="198" height="285" fill="none" stroke="#4a2c17" stroke-width="1.3"/>
-  <rect x="8.5" y="8.5" width="193" height="280" fill="none" stroke="#a67c2e" stroke-width=".45"/>
-  <rect x="11" y="11" width="188" height="275" fill="none" stroke="#a67c2e" stroke-width="1" stroke-dasharray="0 1.7" stroke-linecap="round"/>
-  <rect x="13.5" y="13.5" width="183" height="270" fill="none" stroke="#4a2c17" stroke-width=".6"/>
-  <rect x="19.5" y="19.5" width="171" height="258" fill="none" stroke="#4a2c17" stroke-width=".3"/>
-  <g id="vines" fill="none" stroke-linecap="round"></g>
-  <use href="#lozenge" transform="translate(105 16.5)"/>
-  <use href="#lozenge" transform="translate(105 280.5)"/>
-  <use href="#lozenge" transform="translate(16.5 148.5) rotate(90)"/>
-  <use href="#lozenge" transform="translate(193.5 148.5) rotate(90)"/>
-  <use href="#corner" transform="translate(6 6)"/>
-  <use href="#corner" transform="translate(204 6) scale(-1 1)"/>
-  <use href="#corner" transform="translate(6 291) scale(1 -1)"/>
-  <use href="#corner" transform="translate(204 291) scale(-1 -1)"/>
-</svg>
-<main class="content">
-  <h1 id="judul"></h1>
-  <ol id="daftar"></ol>
+<body data-page="home">
+<a class="skip-link" href="#main">Lompat ke isi</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>Pengakuan Dosa</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu">☰</button>
+    <nav class="nav" id="nav" aria-label="Utama">
+      <a href="index.html" class="is-active" aria-current="page">Beranda</a>
+      <a href="arsip.html">Arsip</a>
+      <a href="tentang.html">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">Naskah Tahunan · IPPL</p>
+      <h1 class="hero-title reveal">Pengakuan <em>Dosa</em></h1>
+      <p class="hero-script reveal">setiap tahun, satu lembar baru</p>
+      <p class="hero-lede reveal">Kumpulan saran dan pengakuan yang ditulis apa adanya, disimpan tahun demi tahun seperti lembaran naskah kuno.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-gold" href="arsip.html">Buka arsip</a>
+        <a class="btn btn-ghost" id="latest-link" href="tahun.html?tahun=2026">Edisi terbaru</a>
+      </div>
+      <dl class="stats reveal">
+        <div><dt>Edisi</dt><dd id="stat-years">—</dd></div>
+        <div><dt>Butir</dt><dd id="stat-items">—</dd></div>
+        <div><dt>Terbaru</dt><dd id="stat-latest">—</dd></div>
+      </dl>
+      <div class="ornament" aria-hidden="true">✦</div>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="latest-heading">
+    <div class="section-head">
+      <h2 id="latest-heading">Edisi terbaru</h2>
+      <a class="link-more" id="latest-more" href="tahun.html?tahun=2026">Lihat semua →</a>
+    </div>
+    <ol class="confession-list" id="latest-list"></ol>
+    <p class="notice is-hidden" id="latest-notice" hidden></p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="years-heading">
+    <div class="section-head">
+      <h2 id="years-heading">Arsip tahun</h2>
+      <a class="link-more" href="arsip.html">Semua edisi →</a>
+    </div>
+    <div class="year-grid" id="years-grid"></div>
+  </section>
 </main>
-</div>
 
-<!-- DATA: ubah di sini. Pola: title + items[{saran, nama}] -->
-<script type="application/json" id="data">
-{
-  "title": "Pengakuan Dosa IPPL tahun eksekusi 2026:",
-  "items": [
-    { "saran": "Jangan main klarinet.", "nama": "Muhammad Zaini" },
-    { "saran": "Jangan pernah melambaikan lampu senter ke depan dan ke belakang terlalu cepat. Itu dianggap undangan.", "nama": "Muhammad Zaini" },
-    { "saran": "Jangan pernah berhenti menatap sekitar.", "nama": "Muhammad Zaini" },
-    { "saran": "Jika beruang mendekat, cara menghindarinya adalah dengan menggambar lingkaran besar di tanah.", "nama": "Chairul" },
-    { "saran": "Jangan benci melihat meja panjang", "nama": "" },
-    { "saran": "Subscribe channel faxjri (Auto A)", "nama": "" }
-  ]
-}
-</script>
-<script>
-(function(){
-  // Sulur di tepi border
-  var out='';
-  function p(a,b,h,c){return h?(a+' '+(c+b)):((c+b)+' '+a);}
-  function vine(start,steps,center,horiz,flip,color,w){
-    var s=flip?-1:1,d='M'+p(start,0,horiz,center)+' ';
-    for(var i=0;i<steps;i++){
-      var a=start+i*4,sign=(i%2===0?-1:1)*s;
-      d+=(i===0?'Q'+p(a+2,3.2*sign,horiz,center)+' ':'T')+p(a+4,0,horiz,center)+' ';
-    }
-    out+='<path d="'+d+'" stroke="'+color+'" stroke-width="'+w+'"/>';
-    for(var j=0;j<steps;j++){
-      var sg=(j%2===0?-1:1)*s,q=p(start+j*4+2,1.9*sg,horiz,center).split(' ');
-      out+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r=".7" fill="'+(j%2?'#7a1f2b':'#a67c2e')+'" stroke="none"/>';
-    }
-  }
-  [[41,32,16.5,true],[41,32,280.5,true],[40.5,54,16.5,false],[40.5,54,193.5,false]].forEach(function(v){
-    vine(v[0],v[1],v[2],v[3],false,'#4a2c17',.4);
-    vine(v[0],v[1],v[2],v[3],true,'#a67c2e',.3);
-  });
-  document.getElementById('vines').innerHTML=out;
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">✦ Pengakuan Dosa IPPL</p>
+    <p class="footer-meta">Arsip naskah tahunan · <span id="footer-year">2026</span> · <a href="tentang.html">Tentang situs</a></p>
+  </div>
+</footer>
 
-  // Isi halaman dari JSON
-  var data=JSON.parse(document.getElementById('data').textContent);
-  document.getElementById('judul').textContent=data.title;
-  var ol=document.getElementById('daftar');
-  data.items.forEach(function(it){
-    var li=document.createElement('li');
-    li.appendChild(document.createTextNode(it.saran));
-    if(it.nama){
-      var n=document.createElement('span');
-      n.className='nama';
-      n.textContent=' ~'+it.nama;
-      li.appendChild(n);
-    }
-    ol.appendChild(li);
-  });
-})();
-</script>
+<script src="assets/js/site.js"></script>
 </body>
 </html>

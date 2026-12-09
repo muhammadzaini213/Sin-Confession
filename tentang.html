@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tentang — Pengakuan Dosa IPPL</title>
+<meta name="description" content="Tentang situs Pengakuan Dosa IPPL dan cara menambah edisi tahun baru.">
+<meta name="theme-color" content="#140f0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23140f0b'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23c9a24a'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="about">
+<a class="skip-link" href="#main">Lompat ke isi</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span><span>Pengakuan Dosa</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu">☰</button>
+    <nav class="nav" id="nav" aria-label="Utama">
+      <a href="index.html">Beranda</a>
+      <a href="arsip.html">Arsip</a>
+      <a href="tentang.html" class="is-active" aria-current="page">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <section class="page-head wrap">
+    <p class="eyebrow">Tentang</p>
+    <h1 class="page-title">Naskah yang <span class="year-badge">tersimpan</span></h1>
+    <p class="lede">Situs ini menyimpan pengakuan dosa IPPL tahun demi tahun. Setiap tahun punya satu lembar sendiri, jadi tidak ada yang tertimpa saat edisi baru datang.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="prose">
+      <h2>Cara data disimpan</h2>
+      <p>Semua isi naskah ada di folder <code>data</code>. Tidak ada data yang ditulis di dalam halaman HTML, jadi kamu bisa mengeditnya tanpa menyentuh kode tampilan.</p>
+      <pre class="pre">data/
+├─ years.json          ← daftar tahun (indeks)
+└─ tahun/
+   ├─ 2026.json        ← isi edisi 2026
+   └─ 2027.json        ← isi edisi 2027, dan seterusnya</pre>
+      <p>File <code>data/years.json</code> adalah pintu masuk. File ini menyebut tahun terbaru dan satu baris untuk setiap edisi.</p>
+      <p>Satu file edisi bisa berisi lebih dari satu dokumen. Contohnya edisi 2026 punya dokumen <code>naskah</code> (pengakuan) dan <code>pedoman</code>. Keduanya muncul sebagai tab di halaman tahun dan sebagai tautan di kartu arsip.</p>
+
+      <h2>Menambah edisi tahun baru</h2>
+      <ol class="step-list">
+        <li><strong>Salin file tahun lama</strong>Contoh: salin <code>data/tahun/2026.json</code> menjadi <code>data/tahun/2027.json</code>.</li>
+        <li><strong>Ubah isinya</strong>Ganti <code>tahun</code> dan isi setiap dokumen di dalam <code>dokumen</code>.</li>
+        <li><strong>Daftarkan di indeks</strong>Buka <code>data/years.json</code>, tambah satu baris di <code>daftar</code>, lalu ubah <code>tahunTerbaru</code>.</li>
+        <li><strong>Simpan dan unggah</strong>Halaman arsip, beranda, dan statistik akan ikut berubah sendiri.</li>
+      </ol>
+
+      <h2>Bentuk satu edisi</h2>
+      <p>Setiap edisi berisi daftar <code>dokumen</code>. Setiap dokumen berisi butir dengan dua kolom; kolom <code>nama</code> boleh kosong.</p>
+      <pre class="pre">{
+  "tahun": 2026,
+  "dokumen": [
+    {
+      "id": "naskah",
+      "label": "Pengakuan",
+      "judul": "Pengakuan Dosa IPPL 2026",
+      "catatan": "Satu kalimat ringkasan.",
+      "items": [
+        { "saran": "Jangan main klarinet.", "nama": "Muhammad Zaini" }
+      ]
+    }
+  ]
+}</pre>
+
+      <h2>Cetak</h2>
+      <p>Buka satu edisi, lalu tekan tombol <strong>Cetak</strong>. Menu, tombol, dan pencarian akan hilang dari hasil cetak, sehingga yang tersisa hanya judul dan daftar butir.</p>
+
+      <h2>Publish di GitHub Pages</h2>
+      <p>Situs ini hanya file statis, tanpa server. Unggah semua file ke repositori, lalu buka <strong>Settings → Pages</strong> dan pilih branch <code>main</code> dengan folder <code>/ (root)</code>. Situs langsung jalan di <code>https://&lt;nama-pengguna&gt;.github.io/&lt;nama-repo&gt;/</code>.</p>
+      <p>Data dimuat dengan <code>fetch</code>, jadi buka situs lewat alamat GitHub Pages atau server lokal. Membuka file <code>index.html</code> langsung dari folder bisa diblokir browser.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">✦ Pengakuan Dosa IPPL</p>
+    <p class="footer-meta">Arsip naskah tahunan · <span id="footer-year">2026</span> · <a href="tentang.html">Tentang situs</a></p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
