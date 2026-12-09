@@ -1,26 +1,43 @@
+<div align="left">
+
 # Sin-Confession
 
-Arsip **Pengakuan Dosa IPPL** dalam bentuk situs statis. Setiap tahun punya satu naskah sendiri.
+**Arsip Pengakuan Dosa IPPL sebagai situs statis — satu naskah per tahun, tanpa backend.**
+
+</div>
+
+![HTML](https://img.shields.io/badge/HTML5-fed001?style=for-the-badge&logo=html5&logoColor=1a1a00)
+![CSS](https://img.shields.io/badge/CSS3-2d2d2d?style=for-the-badge&logo=css3&logoColor=fed001)
+![JavaScript](https://img.shields.io/badge/JavaScript-fed001?style=for-the-badge&logo=javascript&logoColor=1a1a00)
+![JSON](https://img.shields.io/badge/JSON-2d2d2d?style=for-the-badge&logo=json&logoColor=fed001)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-fed001?style=for-the-badge&logo=githubpages&logoColor=1a1a00)
+![License](https://img.shields.io/badge/License_MIT-2d2d2d?style=for-the-badge&logo=opensourceinitiative&logoColor=fed001)
+
+## Features
+
+**Satu file per edisi:** setiap tahun punya `data/tahun/<tahun>.json` sendiri — tambah tahun tanpa menyentuh halaman.
+**Multi-dokumen dalam satu edisi:** edisi 2026 memuat `naskah` dan `pedoman`, tampil sebagai tab di halaman tahun dan tautan di kartu arsip.
+**Arsip otomatis:** beranda, daftar arsip, dan statistik dibaca langsung dari `data/years.json`.
+**Tanpa build step:** HTML, CSS, dan JS biasa — cukup satu static server.
+**Siap GitHub Pages:** deploy langsung dari branch `main`, folder root.
 
 ## Struktur
 
 ```
 .
-├─ index.html            Beranda
-├─ arsip.html            Daftar semua tahun
-├─ tahun.html            Isi satu tahun (?tahun=2026), dua tab dokumen
-├─ tentang.html          Penjelasan dan panduan
-├─ 404.html
+├─ index.html            # Beranda
+├─ arsip.html            # Daftar semua tahun
+├─ tahun.html            # Isi satu tahun (?tahun=2026), dua tab dokumen
+├─ tentang.html          # Penjelasan dan panduan
+├─ 404.html              # Halaman tidak ditemukan
 ├─ assets/
-│  ├─ css/style.css
-│  └─ js/site.js
+│  ├─ css/style.css      # Gaya situs
+│  └─ js/site.js         # Pemuatan data dan tab
 └─ data/
-   ├─ years.json         Indeks tahun + tahun terbaru
+   ├─ years.json         # Indeks tahun + tahun terbaru
    └─ tahun/
-      └─ 2026.json       Isi edisi 2026 (naskah + pedoman)
+      └─ 2026.json       # Isi edisi 2026 (naskah + pedoman)
 ```
-
-Satu file edisi bisa berisi lebih dari satu dokumen. Edisi 2026 punya dokumen `naskah` dan `pedoman`. Keduanya tampil sebagai tab di halaman tahun dan tautan di kartu arsip.
 
 ## Menambah tahun baru
 
@@ -58,7 +75,7 @@ Contoh baris baru di `data/years.json`:
 Data dimuat dengan `fetch`, jadi perlu server:
 
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080   # 1. Jalankan static server di root repo
 ```
 
 Lalu buka <http://localhost:8080>.
@@ -69,3 +86,13 @@ Lalu buka <http://localhost:8080>.
 2. Buka **Settings → Pages**.
 3. Pilih **Deploy from a branch**, branch `main`, folder `/ (root)`.
 4. Situs jalan di `https://<user>.github.io/<repo>/`.
+
+> Data dimuat via `fetch`, jadi membuka `index.html` langsung dari filesystem tidak akan bekerja.
+
+## License
+
+MIT — lihat [LICENSE](LICENSE).
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=fed001)](https://github.com/muhammadzaini213)
