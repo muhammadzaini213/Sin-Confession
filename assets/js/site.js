@@ -80,10 +80,20 @@
 
   function yearCard(meta, data) {
     var card = el("div", "year-card");
+    var docs = docsOf(data);
+    var firstHref = yearHref(meta.tahun, docs.length ? docs[0].id : null);
+
+    var hit = el("a", "year-card-hit");
+    hit.href = firstHref;
+    hit.setAttribute(
+      "aria-label",
+      "Buka edisi " + meta.tahun + (docs.length ? " \u2014 " + docLabel(docs[0]) : "")
+    );
+    card.appendChild(hit);
+
     card.appendChild(el("span", "year-card-num", String(meta.tahun)));
     card.appendChild(el("span", "year-card-title", meta.judul || ""));
 
-    var docs = docsOf(data);
     var info = docs.length
       ? docs
           .map(function (doc) {

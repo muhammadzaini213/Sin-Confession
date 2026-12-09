@@ -438,7 +438,7 @@ a {
 
 .year-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(264px, 1fr));
   gap: 16px;
 }
 
@@ -468,8 +468,20 @@ a {
   font-size: 0.9rem;
 }
 
+.year-card-hit {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.year-card-hit:focus-visible {
+  outline: 2px solid var(--gold-soft);
+  outline-offset: 3px;
+}
+
 .year-card:hover,
-.year-card:focus-visible {
+.year-card:focus-within {
   transform: translateY(-3px);
   border-color: var(--gold);
   box-shadow: 0 22px 44px -28px rgba(0, 0, 0, 0.95);
@@ -490,13 +502,15 @@ a {
 
 .year-card-meta {
   margin-top: 8px;
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .year-card-links {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
