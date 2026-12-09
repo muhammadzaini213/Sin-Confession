@@ -13,6 +13,12 @@
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-fed001?style=for-the-badge&logo=githubpages&logoColor=1a1a00)
 ![License](https://img.shields.io/badge/License_MIT-2d2d2d?style=for-the-badge&logo=opensourceinitiative&logoColor=fed001)
 
+## Preview
+
+![Beranda Sin-Confession](assets/img/preview-beranda.png)
+
+![Halaman naskah 2026 dengan tab Pengakuan dan Pedoman](assets/img/preview-naskah.png)
+
 ## Features
 
 **Satu file per edisi:** setiap tahun punya `data/tahun/<tahun>.json` sendiri — tambah tahun tanpa menyentuh halaman.
@@ -32,7 +38,8 @@
 ├─ 404.html              # Halaman tidak ditemukan
 ├─ assets/
 │  ├─ css/style.css      # Gaya situs
-│  └─ js/site.js         # Pemuatan data dan tab
+│  ├─ js/site.js         # Pemuatan data dan tab
+│  └─ img/               # Screenshot untuk README
 └─ data/
    ├─ years.json         # Indeks tahun + tahun terbaru
    └─ tahun/
